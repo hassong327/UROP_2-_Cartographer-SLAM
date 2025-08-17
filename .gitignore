@@ -1,0 +1,25 @@
+build/
+install/
+log/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+.venv/
+venv/
+
+# VSCode/IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Maps or large generated files (필요 시)
+*.pgm
+*.bt
+*.bag
+*.pcd
