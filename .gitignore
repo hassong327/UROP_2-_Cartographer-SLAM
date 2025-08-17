@@ -1,6 +1,8 @@
+# ROS2/colcon 빌드 산출물 (보통 src 밖에 있지만 혹시 모르니)
 build/
 install/
 log/
+
 # Python
 __pycache__/
 *.pyc
