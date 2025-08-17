@@ -1,4 +1,4 @@
-# ROS2/colcon 빌드 산출물 (보통 src 밖에 있지만 혹시 모르니)
+# ROS2/colcon
 build/
 install/
 log/
@@ -12,7 +12,7 @@ __pycache__/
 .venv/
 venv/
 
-# VSCode/IDE
+# IDE
 .vscode/
 .idea/
 
@@ -20,8 +20,7 @@ venv/
 .DS_Store
 Thumbs.db
 
-# Maps or large generated files (필요 시)
+# Large generated (optional)
 *.pgm
-*.bt
 *.bag
 *.pcd
